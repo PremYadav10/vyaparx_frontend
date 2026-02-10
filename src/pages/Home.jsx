@@ -159,8 +159,16 @@ const Home = () => {
             <h3 className="text-xl font-semibold mb-4">Contact Details</h3>
 
             <p><b>Name:</b> Prem Kumar Yadav</p>
-            <p><b>Email:</b> your-email@example.com</p>
-            <p><b>Mobile:</b> 9XXXXXXXXX</p>
+            <p><b>Email:</b> premkumaryadav9993@gmail.com</p>
+            <p><b>Mobile:</b> 9893432019</p>
+            <a
+              href="https://premkumaryadav.netlify.app/"  
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block mt-4 bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700"
+            >
+              View Portfolio
+            </a>
 
             <p className="text-sm text-gray-500 mt-4">
               * We can customize vyaparX as per your shop needs.
