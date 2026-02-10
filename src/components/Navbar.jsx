@@ -11,7 +11,7 @@ const Navbar = () => {
   return (
     <div className="bg-white shadow px-6 py-4 flex justify-between items-center">
       {/* LEFT */}
-      <img src="../../public/vyaparxlogo1.png" alt="vyaparX Logo" className="h-12 w-auto" />
+      <img src="/vyaparxlogo1.png" alt="vyaparX Logo" className="h-12 w-auto" />
 
       {/* RIGHT */}
       <div className="flex gap-4 items-center">

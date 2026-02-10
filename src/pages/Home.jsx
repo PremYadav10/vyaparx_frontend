@@ -8,7 +8,7 @@ const Home = () => {
         <div className="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
           {/* <h1 className="text-2xl font-bold text-blue-600">vyaparX</h1> */}
             <img
-              src="../../public/vyaparxlogo1.png"
+              src="/vyaparxlogo1.png"
               alt="vyaparX Logo"
               className="h-12 w-auto"
             />
@@ -47,7 +47,7 @@ const Home = () => {
 
           <div className="flex justify-center">
             <img
-              src="../../public/vyaparx.png"
+              src="/vyaparx.png"
               alt="Billing Software"
               className="rounded shadow-lg"
             />
@@ -65,7 +65,7 @@ const Home = () => {
           <div className="grid md:grid-cols-3 gap-8">
             <div className="bg-white p-6 rounded shadow">
               <img
-                src="../../public/gstnongst.png"
+                src="/gstnongst.png"
                 className="mb-4 rounded"
               />
               <h3 className="text-xl font-semibold mb-2">
@@ -78,7 +78,7 @@ const Home = () => {
 
             <div className="bg-white p-6 rounded shadow">
               <img
-                src="../../public/invetory.png"
+                src="/invetory.png"
                 className="mb-4 rounded"
               />
               <h3 className="text-xl font-semibold mb-2">
@@ -91,7 +91,7 @@ const Home = () => {
 
             <div className="bg-white p-6 rounded shadow">
               <img
-                src="../../public/salesreport.png"
+                src="/salesreport.png"
                 className="mb-4 rounded"
               />
               <h3 className="text-xl font-semibold mb-2">
